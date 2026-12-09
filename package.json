@@ -1,0 +1,13 @@
+{
+  "name": "durvun-arvait",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open /Durvun-Arvait-website.html",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "6.0.7"
+  }
+}
